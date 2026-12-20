@@ -1,12 +1,10 @@
 <img src="orbital.webp" width="100%" alt="Hello, world!">
 
-### 👨🏻‍💻 About me
+### About
 
-- 👋 Hi, I’m **Aleksei**. I build web apps, from the first database table to the screen you use every day.
-- ⚡ My favorite kind of **automation** starts with someone saying, “I copy this from one system to another every morning.”
-- 🤖 I build **AI agents** that work with APIs and bring information from different tools into one place.
-- 📊 I work on **data analytics**, from collecting and cleaning raw data to building dashboards.
-- 🛠 I’m interested in **distributed systems**, especially how services keep working when one of them goes offline.
+I design and build complex software systems. I’m especially interested in how architecture decisions shape performance under heavy load, from keeping latency low to scaling throughput as demand grows.
+
+I enjoy exploring new technologies and figuring out where they’re worth using.
 
 <br>
 
