@@ -1,4 +1,4 @@
-<img src="orbital.webp" width="100%" alt="Hello, world!">
+<img src="aurora-hello.webp" width="100%" alt="Hello, world!">
 
 ### About
 
@@ -35,7 +35,5 @@ I enjoy exploring new technologies and figuring out where they’re worth using.
 ### 🐍 [GitHub activity](https://github.com/Aleksei-11?tab=overview#year-list-container)
 
 [![A snake tracing my initials, AS](assets/snake.gif)](https://github.com/Aleksei-11?tab=overview#year-list-container)
-
-[![Repositories](assets/repos.png)](https://github.com/Aleksei-11?tab=repositories) [![Stars](assets/stars.png)](https://github.com/Aleksei-11?tab=stars)
 
 <img src="assets/wave.webp" width="100%" alt="Thanks for stopping by!">
