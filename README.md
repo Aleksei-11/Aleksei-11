@@ -1,4 +1,4 @@
-<img src="north.webp" width="100%" alt="Aleksei Safronov — Northern lights">
+<img src="orbital.webp" width="100%" alt="Hello, world!">
 
 ### 👨🏻‍💻 About me
 
