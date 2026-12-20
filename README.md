@@ -1,4 +1,4 @@
-<img src="aurora-hello.webp" width="100%" alt="Hello, world!">
+<img src="horizon.webp" width="100%" alt="Hello, world!">
 
 ### About
 
